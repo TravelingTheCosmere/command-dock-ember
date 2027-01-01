@@ -47,12 +47,12 @@
       }
     ]
   },
-  "url": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit",
-  "manifest": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/latest/download/command-dock-ember.json",
-  "download": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/download/v0.7.2/command-dock-ember.zip",
-  "readme": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/blob/main/README.md",
-  "changelog": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/blob/main/CHANGELOG.md",
-  "bugs": "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/issues",
+  "url": "https://github.com/TravelingTheCosmere/command-dock-ember",
+  "manifest": "https://github.com/TravelingTheCosmere/command-dock-ember/releases/latest/download/command-dock-ember.json",
+  "download": "https://github.com/TravelingTheCosmere/command-dock-ember/releases/download/v0.7.2/command-dock-ember.zip",
+  "readme": "https://github.com/TravelingTheCosmere/command-dock-ember/blob/main/README.md",
+  "changelog": "https://github.com/TravelingTheCosmere/command-dock-ember/blob/main/CHANGELOG.md",
+  "bugs": "https://github.com/TravelingTheCosmere/command-dock-ember/issues",
   "license": "LICENSE",
   "socket": false
 }

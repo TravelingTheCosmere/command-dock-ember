@@ -1,0 +1,14 @@
+{
+  "name": "command-dock-ember",
+  "version": "0.7.2",
+  "private": true,
+  "type": "module",
+  "description": "Command Dock: Ember add-on for Foundry VTT v14",
+  "author": "Greywolf Games",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "lint": "node tools/lint.mjs",
+    "package": "node tools/package.mjs"
+  }
+}

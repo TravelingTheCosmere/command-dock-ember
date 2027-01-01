@@ -3,9 +3,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 const SEMVER = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:[-+][0-9A-Za-z.-]+)?$/;
 const MANIFEST = new URL("../module.json", import.meta.url);
 
-// Foundry lists this add-on from the Command Dock release URL. Keep that
-// published manifest and download host so existing installs keep working.
-const PUBLISH_REPO = "https://github.com/TravelingTheCosmere/ember-crucible-toolkit";
+const PUBLISH_REPO = "https://github.com/TravelingTheCosmere/command-dock-ember";
 
 export function versionFromTag(tag) {
   const raw = String(tag ?? "").trim();

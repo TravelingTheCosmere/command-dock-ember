@@ -15,15 +15,15 @@ test("versionFromTag strips a leading v and rejects empty values", () => {
   assert.throws(() => versionFromTag("v"));
 });
 
-test("stamp keeps the published Foundry manifest host", () => {
+test("stamp publishes the Ember manifest from command-dock-ember", () => {
   const original = readFileSync(manifestUrl, "utf8");
   const dir = mkdtempSync(join(tmpdir(), "ember-stamp-"));
   const manifestPath = join(dir, "module.json");
   writeFileSync(manifestPath, original);
   assert.equal(stampManifest(manifestPath, "v0.4.1"), "0.4.1");
   const stamped = JSON.parse(readFileSync(manifestPath, "utf8"));
-  assert.equal(stamped.manifest, "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/latest/download/command-dock-ember.json");
-  assert.equal(stamped.download, "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/download/v0.4.1/command-dock-ember.zip");
+  assert.equal(stamped.manifest, "https://github.com/TravelingTheCosmere/command-dock-ember/releases/latest/download/command-dock-ember.json");
+  assert.equal(stamped.download, "https://github.com/TravelingTheCosmere/command-dock-ember/releases/download/v0.4.1/command-dock-ember.zip");
 
   try {
     execFileSync(process.execPath, ["tools/stamp.mjs", "v0.4.1"], {

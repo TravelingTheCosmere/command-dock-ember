@@ -5,7 +5,7 @@ import { test } from "node:test";
 const ember = JSON.parse(readFileSync(new URL("../module.json", import.meta.url), "utf8"));
 const lang = JSON.parse(readFileSync(new URL("../lang/en.json", import.meta.url), "utf8"));
 
-test("Ember manifest keeps the published Foundry install URLs", () => {
+test("Ember manifest publishes from the command-dock-ember repository", () => {
   assert.equal(ember.id, "command-dock-ember");
   assert.equal(ember.title, "Command Dock: Ember");
   assert.equal(ember.version, "0.7.2");
@@ -14,8 +14,9 @@ test("Ember manifest keeps the published Foundry install URLs", () => {
   assert.equal(ember.authors.length, 1);
   assert.equal(ember.authors[0].name, "Greywolf Games");
   assert.equal(ember.authors[0].url, "https://greywolfgames.net");
-  assert.equal(ember.manifest, "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/latest/download/command-dock-ember.json");
-  assert.equal(ember.download, "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/download/v0.7.2/command-dock-ember.zip");
+  assert.equal(ember.url, "https://github.com/TravelingTheCosmere/command-dock-ember");
+  assert.equal(ember.manifest, "https://github.com/TravelingTheCosmere/command-dock-ember/releases/latest/download/command-dock-ember.json");
+  assert.equal(ember.download, "https://github.com/TravelingTheCosmere/command-dock-ember/releases/download/v0.7.2/command-dock-ember.zip");
   const required = ember.relationships.requires[0];
   assert.equal(required.id, "command-dock");
   assert.equal(required.manifest, "https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/latest/download/command-dock.json");
@@ -35,5 +36,6 @@ test("player-facing files stay generic", () => {
   }
   const readme = readFileSync(new URL("../README.md", import.meta.url), "utf8");
   assert.equal(readme.includes("Command Dock: Crucible"), false);
+  assert.equal(readme.includes("https://github.com/TravelingTheCosmere/command-dock-ember/releases/latest/download/command-dock-ember.json"), true);
   assert.equal(readme.includes("https://github.com/TravelingTheCosmere/ember-crucible-toolkit/releases/latest/download/command-dock-ember.json"), true);
 });
